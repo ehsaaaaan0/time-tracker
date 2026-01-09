@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Zeittracker</string>
+
+    <string name="web_client_id">469011340138-gdfjgsfqj9rq7qot1vip6727840uh0su.apps.googleusercontent.com</string>
+    <!-- Log In Content-->
+    <string name="email">Email</string>
+    <string name="password">Passwort</string>
+    <string name="forgot_password">Passwort vergessen\?</string>
+    <string name="log_in">Einloggen</string>
+    <string name="google">Google</string>
+    <string name="continue_tv">Oder Weiter mit</string>
+    <string name="don_t_account">Sie haben kein Konto</string>
+    <string name="sign_up">Anmelden</string>
+    <!-- Sign Up Content   -->
+    <string name="full_name">Vollständiger Name</string>
+    <string name="already_account">Sie haben bereits ein Konto\?</string>
+    <string name="breakfast">Frühstück</string>
+    <string name="user_profile">Benutzerprofil</string>
+    <string name="sign_out">ABMELDEN</string>
+    <string name="change_password">PASSWORT ÄNDERN</string>
+    <string name="collect_materials">MATERIALIEN SAMMELN</string>
+    <string name="description">Beschreibung</string>
+    <string name="start_timer">TIMER STARTEN</string>
+    <string name="add_timer">ZEITEN HINZUFÜGEN</string>
+    <string name="current_timer">Aktueller Timer</string>
+    <string name="add_tag">TAG HINZUFÜGEN</string>
+    <string name="stop_timer">STOPPE TIMER</string>
+    <string name="search">Suche</string>
+    <string name="date">Datum</string>
+    <string name="sketching">Skizzierung</string>
+    <string name="_3_more">3 mehr....</string>
+    <string name="find_the_main_idea">Finden Sie die Hauptidee</string>
+    <string name="start">Anfang</string>
+    <string name="end">Ende</string>
+    <string name="duration">Dauer</string>
+    <string name="wireframing">Wireframing</string>
+    <string name="add_new_project">Neues Projekt hinzufügen</string>
+    <string name="project_name">Projektname</string>
+    <string name="short_description">Beschreibung</string>
+    <string name="add_project">Projekt hinzufügen</string>
+    <string name="update_project">Projekt aktualisieren</string>
+    <string name="start_time">Startzeit</string>
+    <string name="ending_time">Endzeit</string>
+    <string name="starting_time">Startzeit</string>
+    <string name="add">Hinzufügen</string>
+    <string name="update_tags">Tags aktualisieren</string>
+    <string name="tags">Tags</string>
+    <string name="tags_comma_sep">Tags (Komma sep.)</string>
+    <string name="update_information">Informationen aktualisieren</string>
+    <string name="location">Ort</string>
+    <string name="more_details">Mehr Details</string>
+    <string name="archived_projects">Archivierte Projekte</string>
+    <string name="time_tracker">Zeittracker</string>
+    <string name="email_address">E-Mail-Addresse</string>
+    <string name="current_password">Aktuelles Passwort</string>
+    <string name="new_password">Neues Passwort</string>
+    <string name="change_your_password">Ändern Sie Ihr Passwort</string>
+    <string name="ascending_sort">Aufsteigende Sortierung</string>
+    <string name="descending_sort">Absteigende Sortierung</string>
+    <string name="home">Home</string>
+    <string name="profile">Profil</string>
+    <string name="change_language">Sprache ändern</string>
+    <string name="english">Englisch</string>
+    <string name="french">Französisch</string>
+    <string name="german">Deutsch</string>
+
+</resources>

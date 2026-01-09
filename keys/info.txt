@@ -1,0 +1,3 @@
+Key password:		12345678
+Key alias:		key0
+Key store password:	12345678

@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Time Tracker</string>
+
+    <string name="web_client_id">469011340138-gdfjgsfqj9rq7qot1vip6727840uh0su.apps.googleusercontent.com</string>
+    <!-- Log In Content-->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="log_in">LOG IN</string>
+    <string name="google">Google</string>
+    <string name="continue_tv">Or Continue with</string>
+    <string name="don_t_account">Don\'t have an account</string>
+    <string name="sign_up">SIGN UP</string>
+    <!-- Sign Up Content   -->
+    <string name="full_name">Full Name</string>
+    <string name="already_account">Already have an account?</string>
+    <string name="breakfast">Breakfast</string>
+    <string name="user_profile">User Profile</string>
+    <string name="sign_out">SIGN OUT</string>
+    <string name="change_password">CHANGE PASSWORD</string>
+    <string name="collect_materials">COLLECT MATERIALS</string>
+    <string name="description">Description</string>
+    <string name="start_timer">START TIMER</string>
+    <string name="add_timer">ADD DURATION</string>
+    <string name="current_timer">Current Timer</string>
+    <string name="add_tag">ADD TAG</string>
+    <string name="stop_timer">STOP TIMER</string>
+    <string name="search">Search</string>
+    <string name="date">Date</string>
+    <string name="sketching">Sketching</string>
+    <string name="_3_more">3 more....</string>
+    <string name="find_the_main_idea">Find the main idea</string>
+    <string name="start">Start</string>
+    <string name="end">End</string>
+    <string name="duration">Duration</string>
+    <string name="wireframing">Wireframing</string>
+    <string name="add_new_project">Add New Project</string>
+    <string name="project_name">Project Name</string>
+    <string name="short_description">Short Description</string>
+    <string name="add_project">Add Project</string>
+    <string name="update_project">Update Project</string>
+    <string name="start_time">Start Time</string>
+    <string name="ending_time">Ending Time</string>
+    <string name="starting_time">Starting Time</string>
+    <string name="add">Add</string>
+    <string name="update_tags">Update Tags</string>
+    <string name="tags">Tags</string>
+    <string name="tags_comma_sep">Tags (comma sep.)</string>
+    <string name="update_information">Update Information</string>
+    <string name="location">Location</string>
+    <string name="more_details">More details</string>
+    <string name="archived_projects">Archived Projects</string>
+    <string name="time_tracker">Time Tracker</string>
+    <string name="email_address">Email Address</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="change_your_password">Change your password</string>
+    <string name="ascending_sort">Ascending Sort</string>
+    <string name="descending_sort">Descending Sort</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="change_language">Change Language</string>
+    <string name="english">English</string>
+    <string name="french">French</string>
+    <string name="german">German</string>
+    <string name="track_time_for">Track time for . . .</string>
+    <string name="starting_date">Starting Date</string>
+    <string name="ending_date">Ending Date</string>
+    <string name="end_time">End Time</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="add_field">Add Field</string>
+
+    <string-array name="fields">
+        <item>Select Your Type</item>
+        <item>String</item>
+        <item>Integer</item>
+        <item>Float</item>
+        <item>Boolean</item>
+    </string-array>
+
+    <string-array name="bool">
+        <item>True</item>
+        <item>False</item>
+    </string-array>
+
+</resources>

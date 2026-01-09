@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Suivi du temps</string>
+
+    <string name="web_client_id">469011340138-gdfjgsfqj9rq7qot1vip6727840uh0su.apps.googleusercontent.com</string>
+    <!-- Log In Content-->
+    <string name="email">E-mail</string>
+    <string name="password">Mot de passe</string>
+    <string name="forgot_password">Mot de passe oublié\?</string>
+    <string name="log_in">Connexion</string>
+    <string name="google">Google</string>
+    <string name="continue_tv">Ou Continuez avec</string>
+    <string name="don_t_account">Je n\'ai pas de compte</string>
+    <string name="sign_up">S\'inscrire</string>
+    <!-- Sign Up Content   -->
+    <string name="full_name">Nom et prénom</string>
+    <string name="already_account">Vous avez déjà un compte\?</string>
+    <string name="breakfast">Petit-déjeuner</string>
+    <string name="user_profile">Profil de l\'utilisateur</string>
+    <string name="sign_out">SE DÉCONNECTER</string>
+    <string name="change_password">CHANGER LE MOT DE PASSE</string>
+    <string name="collect_materials">COLLECTER DES MATÉRIAUX</string>
+    <string name="description">LA DESCRIPTION</string>
+    <string name="start_timer">DÉMARRER LA MINUTERIE</string>
+    <string name="add_timer">AJOUTER MINUTERIE</string>
+    <string name="current_timer">Minuterie actuelle</string>
+    <string name="add_tag">AJOUTER UNE ÉTIQUETTE</string>
+    <string name="stop_timer">ARRÊTER LA MINUTERIE</string>
+    <string name="search">Chercher</string>
+    <string name="date">Date</string>
+    <string name="sketching">Esquisse</string>
+    <string name="_3_more">3 autres....</string>
+    <string name="find_the_main_idea">Trouver l\'idée principale</string>
+    <string name="start">Commencer</string>
+    <string name="end">Fin</string>
+    <string name="duration">Durée</string>
+    <string name="wireframing">Filaire</string>
+    <string name="add_new_project">Ajouter un nouveau projet</string>
+    <string name="project_name">nom du projet</string>
+    <string name="short_description">brève description</string>
+    <string name="add_project">Ajouter un projet</string>
+    <string name="update_project">Mettre à jour le projet</string>
+    <string name="start_time">Heure de début</string>
+    <string name="ending_time">Heure de fin</string>
+    <string name="starting_time">Heure de départ</string>
+    <string name="add">Ajouter</string>
+    <string name="update_tags">Mettre à jour les balises</string>
+    <string name="tags">Mots clés</string>
+    <string name="tags_comma_sep">Balises (virgule séparée)</string>
+    <string name="update_information">Mettre à jour les informations</string>
+    <string name="location">Emplacement</string>
+    <string name="more_details">Plus de détails</string>
+    <string name="archived_projects">Projets archivés</string>
+    <string name="time_tracker">Suivi du temps</string>
+    <string name="email_address">Adresse e-mail</string>
+    <string name="current_password">Mot de passe actuel</string>
+    <string name="new_password">nouveau mot de passe</string>
+    <string name="change_your_password">changez votre mot de passe</string>
+    <string name="ascending_sort">Tri croissant</string>
+    <string name="descending_sort">Tri décroissant</string>
+    <string name="home">Maison</string>
+    <string name="profile">Profil</string>
+    <string name="change_language">Changer de langue</string>
+    <string name="english">Anglais</string>
+    <string name="french">Français</string>
+    <string name="german">Allemand</string>
+
+</resources>

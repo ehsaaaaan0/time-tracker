@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#32DE8A</color>
+    <color name="purple_500">#121212</color>
+    <color name="purple_700">#121212</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+<!--My Colours-->
+
+    <color name="light_green">#32DE8A</color>
+    <color name="text_color">#C7C7C7</color>
+    <color name="black_tint">#2A2A2A</color>
+    <color name="bg_color">#121212</color>
+    <color name="dark_gray">#5E5E5E</color>
+    <color name="pink">#F64555</color>
+
+
+    <color name="swipeoption_green">#36CF8E</color>
+    <color name="swipeoption_blue">#3693D0</color>
+    <color name="swipeoption_purple">#ff1744</color>
+
+</resources>
